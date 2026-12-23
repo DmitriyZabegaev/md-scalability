@@ -1,1 +1,1 @@
-The article will be placed here after publication.
+The article is posted here: https://jre.cplire.ru/article/3070/
